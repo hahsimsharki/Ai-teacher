@@ -1,0 +1,6 @@
+{
+  "name": "AI Teacher Studio",
+  "description": "An AI-powered teaching assistant capable of multilingual instruction, parsing content from URLs, and generating AI images and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
